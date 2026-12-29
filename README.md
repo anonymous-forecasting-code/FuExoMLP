@@ -1,4 +1,4 @@
-# FuExoMLP: Lightweight State-Conditioned Future Mapping for Time Series Forecasting with Known Future Exogenous Variables
+# FuExoMLP: Lightweight state-conditioned mapping of future covariates for time series forecasting
 
 This repository contains the anonymous code package for the paper above. It includes the model implementation, benchmark runner, datasets, and experiment scripts needed to reproduce the main forecasting experiments.
 
